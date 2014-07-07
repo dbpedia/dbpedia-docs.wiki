@@ -1,1 +1,0 @@
-# List of available code / repositories in DBpedia
