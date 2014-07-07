@@ -1,11 +1,12 @@
 # Install Virtuoso
 
-**Option 1** (standard debian based distributions)
-(note that it might be an old version)
+**Option 1**: Standard distributions (note that it might be an old version)
 ```console
-$sudo apt-get install virtuoso-opensource virtuoso-server
+# Debian-based systems
+$sudo apt-get install virtuoso-opensource
 ```
-**Option 2** (LOD2 stack packages, usually latest version)
+
+**Option 2**: LOD2 stack packages (usually latest version)
 (See [this page](http://wiki.lod2.eu/display/LOD2DOC/Installation+of+a+local+LOD2+stack) for more options)
 ```console
 # download the repository package 
@@ -15,5 +16,17 @@ $ sudo dpkg -i lod2stable-repository.deb
 # update the repository database 
 $ sudo apt-get update
 # install lod2-virtuoso-opensource
-sudo apt-get install lod2-virtuoso-opensource
+$ sudo apt-get install lod2-virtuoso-opensource
+```
+
+**Option 3**: Build from [source](https://github.com/openlink/virtuoso-opensource.git)
+```console
+# download the code
+$ git clone https://github.com/openlink/virtuoso-opensource.git
+$ cd virtuoso-opensource
+# Build 
+$ ./autogen.sh
+$ ./configure # use --help for more installation options
+$ make
+$ make install
 ```
