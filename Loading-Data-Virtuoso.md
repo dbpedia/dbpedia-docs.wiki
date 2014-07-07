@@ -1,4 +1,4 @@
-# Install Virtuoso
+## Install Virtuoso
 
 **Option 1**: Standard distributions (note that it might be an old version)
 ```console
@@ -30,3 +30,13 @@ $ ./configure # use --help for more installation options
 $ make
 $ make install
 ```
+
+## Loading data
+
+### Command Line Interface (more powerful / faster)
+
+### Web Interface (more user friendly / slower)
+* Open the Conductor interface: http://localhost:8890/conductor (port might differ in your installation)
+* Navigate to `Linked Data` -> `Quad Store Upload`
+* Upload a file or point to a remote URL
+* **Remember** to put the proper `Named Graph IRI` (usually http://dbpedia.org)
