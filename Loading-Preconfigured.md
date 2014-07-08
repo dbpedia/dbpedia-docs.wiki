@@ -6,3 +6,9 @@
   * http://lod.openlinksw.com/sparql: cache of the whole LOD Cloud (use http://dbpedia.org as a graph)
 * http://live.dbpedia.org: public [DBpedia endpoint](http://live.dbpedia.org/sparql) hosting data extracted from Wikipedia in real-time
   * http://dbpedia-live.openlinksw.com/sparql: DBpedia Live mirror
+
+## Self-Hosted options
+(todo)
+
+## Managed options
+(todo)
