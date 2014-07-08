@@ -8,9 +8,21 @@ OWLIM will normally be built against the latest version of the Aduna OpenRDF Ses
 
 # Configuration
 
-By default OWLIM internal data files are stored in the user home directory. storage partition is not the same one intended to host the OWLIM internal data, this can be changed by adding the following parameter to 'JAVA_OPTS' prior to running the application server:
-`export JAVA_OPTS='-Dinfo.aduna.platform.appdata.basedir=/other/dir/'`
+By default OWLIM internal data files are stored in the user home directory. This option can be overridden by adding the following parameter to 'JAVA_OPTS' prior to running the application server:
+
+`export JAVA_OPTS='-Dinfo.aduna.platform.appdata.basedir=/other/dir/ -Xmx29491m'`
+
+Having the server running, open the Sesame Workbench at `SERVER_URL:PORT/openrdf-workbench` and create a new OWLIM-SE repository giving it a name and the following parameters:
+
+    Ruleset=owl-horst-optimized
+    Entity index size=75000000
+    Total cache memory=12165m
+    Main undex memory=12165m
+
+
 
 # RDF Data Loading
+
+There are 
 
 # Data Access / Querying
