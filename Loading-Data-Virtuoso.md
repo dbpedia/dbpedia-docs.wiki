@@ -34,6 +34,8 @@ $ make install
 # If you don't override the path in ./configure VOS is installed in /usr/local/virtuoso-opensource/
 ```
 
+### Initial Setup
+
 ## Loading data
 
 ### Command Line Interface (more powerful / faster)
