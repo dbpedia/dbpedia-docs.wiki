@@ -43,3 +43,6 @@ $ make install
 * Navigate to `Linked Data` -> `Quad Store Upload`
 * Upload a file or point to a remote URL
 * **Remember** to put the proper `Named Graph IRI` (usually http://dbpedia.org)
+
+
+## SPARQL Endpoint access
