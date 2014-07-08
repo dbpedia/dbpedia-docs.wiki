@@ -40,9 +40,10 @@ By default, the Virtuoso server listens for HTTP at TCP port 8890, and for SQL d
 
 The `virtuoso.ini` file is located in `/etc/visrtuoso/` on a dpkg / rpm installation or in `{install-dir}/var/lib/virtuoso/db/' when build from source (unless configured otherwise).
 
-Similarly, the database resides in `/var/lib/virtuoso/db/` or `{install-dir}/var/lib/virtuoso/db/`.
-If the server is terminated normally the `virtuoso.db` contains all the data can be copied.
+Similarly, the database resides in `/var/lib/virtuoso/db/virtuoso.db` or `{install-dir}/var/lib/virtuoso/db/virtuoso.db`.
+If the server is terminated normally the `virtuoso.db` contains all the data and can be copied as a normal file to be opened by another server.
 
+dpkg / rpm installation provide init.d scripts (that may not be enabled by default) and can be invoked by `sudo service virtuoso-opensource {start|stop|force-stop|restart}`. Compiled installations can reuse the [existing script](https://github.com/openlink/virtuoso-opensource/tree/develop/7/debian) or start with `{install-dir}/bin/virtuoso-t -f <virtuoso.ini file>`
 
 ## Loading data
 
