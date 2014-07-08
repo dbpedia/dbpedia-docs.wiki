@@ -8,6 +8,9 @@ OWLIM will normally be built against the latest version of the Aduna OpenRDF Ses
 
 # Configuration
 
+By default OWLIM internal data files are stored in the user home directory. storage partition is not the same one intended to host the OWLIM internal data, this can be changed by adding the following parameter to 'JAVA_OPTS' prior to running the application server:
+`export JAVA_OPTS='-Dinfo.aduna.platform.appdata.basedir=/other/dir/'`
+
 # RDF Data Loading
 
 # Data Access / Querying
