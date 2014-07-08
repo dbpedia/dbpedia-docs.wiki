@@ -13,3 +13,4 @@ For an overview of all the available repositories you can check out [repo list f
   * [Virtuoso Server](Loading-Data-Virtuoso)
   * [OWLIM Server](Loading-Data-OWLIM)
   * {more servers to be added)
+  * [Preconfigured options](Loading-Preconfigured)
