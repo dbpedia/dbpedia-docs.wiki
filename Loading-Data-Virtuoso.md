@@ -21,12 +21,14 @@ $ sudo apt-get install lod2-virtuoso-opensource
 
 **Option 3**: Build from [source](https://github.com/openlink/virtuoso-opensource.git)
 ```console
+# Install necessary packages
+$ sudo apt-get install autoconf automake libtool flex bison gperf gawk m4 make openssl
 # download the code
 $ git clone https://github.com/openlink/virtuoso-opensource.git
 $ cd virtuoso-opensource
 # Build 
 $ ./autogen.sh
-$ ./configure # use --help for more installation options
+$ ./configure --with-readline # use --help for more installation options
 $ make
 $ make install
 ```
