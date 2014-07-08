@@ -31,6 +31,7 @@ $ ./autogen.sh
 $ ./configure --with-readline # use --help for more installation options
 $ make
 $ make install
+# If you don't override the path in ./configure VOS is installed in /usr/local/virtuoso-opensource/
 ```
 
 ## Loading data
