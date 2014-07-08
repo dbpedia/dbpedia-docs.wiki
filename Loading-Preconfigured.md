@@ -2,6 +2,7 @@
 
 ## Directly online
 
-* http://dbpedia.org: public [DBpedia endpoint](http://dbpedia.org) hosting the latest static dump
-  * http://lod.openlinksw.com/sparql
-* http://live.dbpedia.org: public DBpedia endpoint hosting data extracted from Wikipedia newar real-time
+* http://dbpedia.org: public [DBpedia endpoint](http://dbpedia.org/sparql) hosting the latest static dump
+  * http://lod.openlinksw.com/sparql: cache of the whole LOD Cloud (use http://dbpedia.org as a graph)
+* http://live.dbpedia.org: public [DBpedia endpoint](http://live.dbpedia.org/sparql) hosting data extracted from Wikipedia in real-time
+  * http://dbpedia-live.openlinksw.com/sparql: DBpedia Live mirror
