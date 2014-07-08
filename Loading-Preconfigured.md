@@ -1,4 +1,4 @@
-# Precnfigured DBpedia Options
+# Preconfigured DBpedia Options
 
 ## Directly online
 **Note** that the following options do not provide guaranteed availability / SLA. Hosting a local DBpedia database is considered as the best option.
