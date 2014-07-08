@@ -12,7 +12,7 @@ By default OWLIM internal data files are stored in the user home directory. This
 
 `export JAVA_OPTS='-Dinfo.aduna.platform.appdata.basedir=/other/dir/ -Xmx29491m'`
 
-Having the server running, open the Sesame Workbench at `SERVER_URL:PORT/openrdf-workbench` and create a new OWLIM-SE repository giving it a name and the following parameters:
+Having the server running, open the Sesame Workbench at `http://<host>:<port>/openrdf-workbench` and create a new OWLIM-SE repository giving it a name and the following parameters:
 
     Ruleset=owl-horst-optimized
     Entity index size=75000000
@@ -26,6 +26,8 @@ The easiest way to load the DBpedia dataset to use the provided sample applicati
 
     ./example.sh url=http://192.168.1.31:8080/openrdf-sesame repository=my_repo preload=/home/me/wordnet/ username=me password=secret queryfile=none
 
-Will load all RDF files located in /home/me/wordnet/ and its subdirectories in to the repository called my_repo at the Sesame endpoint http://192.168.1.31:8080/openrdf-sesame secured using HTTP authentication with the above credentials. If an error occurs, it will output a message and continue on to the next RDF file.
+Will load all RDF files located in **/home/me/wordnet/** and its subdirectories in to the repository called **my_repo** at the Sesame endpoint **http://192.168.1.31:8080/openrdf-sesame** secured using HTTP authentication with the above credentials. If an error occurs, it will output a message and continue on to the next RDF file.
 
 # Data Access / Querying
+
+Access to the RDF data is available by using the [Sesame APIs](http://openrdf.callimachus.net/sesame/2.7/docs/system.docbook?view) or by using the OpenRDF Workbench interface available at `http://<host>:<port>/openrdf-workbench`
