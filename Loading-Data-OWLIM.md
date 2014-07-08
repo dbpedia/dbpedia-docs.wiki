@@ -20,9 +20,12 @@ Having the server running, open the Sesame Workbench at `SERVER_URL:PORT/openrdf
     Main undex memory=12165m
 
 
-
 # RDF Data Loading
 
-There are 
+The easiest way to load the DBpedia dataset to use the provided sample application `GettingStarted`. Due to its range of functions, the getting started application makes a useful bulk-loading tool. It can load a single file or traverse through a whole directory structure loading any RDF file it can find. If the files are very large, it will automatically insert commit operations at suitable moments, so it is not necessary to convert and split large files in to smaller ones. For example:
+
+    ./example.sh url=http://192.168.1.31:8080/openrdf-sesame repository=my_repo preload=/home/me/wordnet/ username=me password=secret queryfile=none
+
+Will load all RDF files located in /home/me/wordnet/ and its subdirectories in to the repository called my_repo at the Sesame endpoint http://192.168.1.31:8080/openrdf-sesame secured using HTTP authentication with the above credentials. If an error occurs, it will output a message and continue on to the next RDF file.
 
 # Data Access / Querying
