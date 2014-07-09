@@ -6,3 +6,5 @@ The DBpedia Extraction Framework is responsible for all the extraction that happ
 
 For an overview of all the available repositories you can check out [repo list from GitHub](https://github.com/dbpedia).
 
+This documentation applies to DBpedia, however, since DBpedia is a classic LD example many things apply to any RDF / Linked Data sataset.
+
