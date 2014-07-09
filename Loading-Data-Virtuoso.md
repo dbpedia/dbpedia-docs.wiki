@@ -107,7 +107,7 @@ SLEEP=30 # seconds
 while :
 do
         {path-to-VOS}/bin/virtuoso-t -f -c "$iniFile"
-        echo "waiting for $SLEEP seconds until restart..."
+        echo "VOS stopped: waiting for $SLEEP seconds until restart..."
         sleep $SLEEP
 done
-
+```
