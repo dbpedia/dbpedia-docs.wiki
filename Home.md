@@ -6,11 +6,3 @@ The DBpedia Extraction Framework is responsible for all the extraction that happ
 
 For an overview of all the available repositories you can check out [repo list from GitHub](https://github.com/dbpedia).
 
-## Structure
-* [DBpedia Architecture](DBpedia-Architecture)
-* [DBpedia Datasets](DBpedia-Datasets)
-* [Loading Datasets in a Triple-Store](Loading-Data)
-  * [Virtuoso Server](Loading-Data-Virtuoso)
-  * [OWLIM Server](Loading-Data-OWLIM)
-  * {more servers to be added)
-  * [Preconfigured options](Loading-Preconfigured)
