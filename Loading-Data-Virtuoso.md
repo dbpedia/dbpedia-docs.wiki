@@ -85,7 +85,7 @@ Access to the RDF data is available at `http://localhost:8890/sparql`.
 You can set the default graph to `http://dbpedia.org` in the `virtuoso.ini` file.
 
 ## Tips & Tricks
-When hosting multiple databases, it's a common practice to store the databases in a separate folder such as `/opt/virtuoso/databases/<isqlPort>_<httpPort>_<name>/`.
+When hosting multiple databases, it's a common practice to store the databases in a separate folder such as `/opt/virtuoso/7.1.0/databases/dbpedia39_1111_8890/`.
 
 Inside that folder there is a virtuoso.ini file where all paths are relative e.g. 
 ```
