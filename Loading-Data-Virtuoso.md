@@ -80,3 +80,6 @@ Check the original article for more options / details
 
 
 ## SPARQL Endpoint access
+
+Access to the RDF data is available at `http://localhost:8890/sparql`.
+You can set the default graph to `http://dbpedia.org` in the `virtuoso.ini` file.
