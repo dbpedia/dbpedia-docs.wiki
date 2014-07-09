@@ -48,6 +48,29 @@ dpkg / rpm installation provide init.d scripts (that may not be enabled by defau
 ## Loading data
 
 ### Command Line Interface (more powerful / faster)
+The easier way to load multiple files in Virtuoso is to use the [Bulk Loader](http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtBulkRDFLoader).
+
+Put all the data you want to load in a folder and place a `global.graph` file containing the the graph you want to place them in (`http://dbpedia.org` in our case).
+
+Open ISQL
+```console
+# path to isql <isql port> <username> <password>
+$ isql 1111 dba dba
+```
+Load the data
+```console
+# Set the files to be loaded
+
+# ld_dir() to load only from the specified directory, excluding any subdirectories -- 
+# arguments '<source-filename-or-directory>', '<file name pattern>', 'default graph iri in case *.graph files are missing'
+$ ld_dir ('/path/to/files', '*.ttl.gz', 'http://dbpedia.org');
+# ld_dir_all() to load from the specified directory, including any and all subdirectories -- 
+$ ld_dir_all ('/path/to/files', '*.ttl.gz', 'http://dbpedia.org');
+
+# run the loading
+$ rdf_loader_run();
+```
+Check the original article for more options / details
 
 ### Web Interface (more user friendly / slower)
 * Open the Conductor interface: http://localhost:8890/conductor (port might differ in your installation)
