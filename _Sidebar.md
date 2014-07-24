@@ -8,6 +8,6 @@
   * [OWLIM Server](Loading-Data-OWLIM)
   * {more servers to be added)
   * [Preconfigured options](Loading-Preconfigured)
-* [Data Visualization](Data-Visualization)
+* Data Visualization
   * [DBpedia Viewer](DBpedia-Viewer)
   * [Virtuoso FCT](Virtuoso-FCT)
