@@ -111,3 +111,23 @@ do
         sleep $SLEEP
 done
 ```
+
+### Scripts
+
+You can find useful scripts [here](https://github.com/dbpedia/dbpedia-documentation/tree/master/scripts). (The scripts should be adapted with current configuration)
+
+a full download & load example would be the following
+```console
+$ sh dbpedia_download.sh
+# Run clear if you want to delete existing data before loading
+$ sh virtuoso-run-script.sh clear_graph.sql
+# Disabling auto-indexing makes loading faster
+$ sh virtuoso-run-script.sh auto_indexing_disable.sql
+# You need to adapt the folders in the script
+$ sh virtuoso-run-script.sh load_data.sql
+$ sh virtuoso-run-script.sh auto_indexing_enable.sql
+# If you use the FCT plugin, the following re-indexes the data
+$ sh virtuoso-run-script.sh fct_plugin_reindex.sql
+
+
+```
