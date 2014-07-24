@@ -1,0 +1,1 @@
+Since the DBpedia 3.5 release, we introduced a public Mappings Wiki for writing infobox mappings, editing existing ones as well as editing the DBpedia ontology. This allows external contributors to define mappings for the infoboxes they are interested in and to extend the existing DBpedia ontology with additional classes and properties.
