@@ -1,5 +1,6 @@
 ## Contents
 * [DBpedia Architecture](DBpedia-Architecture)
+  * [DBpedia Mappings Wiki](DBpedia-Mappings-Wiki)
 * [DBpedia Datasets](DBpedia-Datasets)
 * [Loading Datasets in a Triple-Store](Loading-Data)
   * [Virtuoso Server](Loading-Data-Virtuoso)
