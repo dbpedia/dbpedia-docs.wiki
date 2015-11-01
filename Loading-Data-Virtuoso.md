@@ -38,7 +38,7 @@ $ make install
 
 By default, the Virtuoso server listens for HTTP at TCP port 8890, and for SQL data access (via iSQL, ODBC, JDBC, OLE DB, ADO.NET, etc.) at TCP port 1111. These ports may be changed by editing the `virtuoso.ini` file.
 
-The `virtuoso.ini` file is located in `/etc/visrtuoso/` on a dpkg / rpm installation or in `{install-dir}/var/lib/virtuoso/db/' when build from source (unless configured otherwise).
+The `virtuoso.ini` file is located in `/etc/virtuoso/` on a dpkg / rpm installation or in `{install-dir}/var/lib/virtuoso/db/' when build from source (unless configured otherwise).
 
 Similarly, the database resides in `/var/lib/virtuoso/db/virtuoso.db` or `{install-dir}/var/lib/virtuoso/db/virtuoso.db`.
 If the server is terminated normally the `virtuoso.db` contains all the data and can be copied as a normal file to be opened by another server.
