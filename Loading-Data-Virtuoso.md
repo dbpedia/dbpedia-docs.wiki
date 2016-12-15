@@ -59,16 +59,16 @@ $ isql 1111 dba dba
 ```
 Load the data
 ```console
-# Set the files to be loaded
+-- Set the files to be loaded
 
-# ld_dir() to load only from the specified directory, excluding any subdirectories -- 
-# arguments '<source-filename-or-directory>', '<file name pattern>', 'default graph iri in case *.graph files are missing'
-$ ld_dir ('/path/to/files', '*.ttl.gz', 'http://dbpedia.org');
-# ld_dir_all() to load from the specified directory, including any and all subdirectories -- 
-$ ld_dir_all ('/path/to/files', '*.ttl.gz', 'http://dbpedia.org');
+-- ld_dir() to load only from the specified directory, excluding any subdirectories -- 
+-- arguments '<source-filename-or-directory>', '<file name pattern>', 'default graph iri in case *.graph files are missing'
+SQL> ld_dir ('/path/to/files', '*.ttl.gz', 'http://dbpedia.org');
+-- ld_dir_all() to load from the specified directory, including any and all subdirectories -- 
+SQL> ld_dir_all ('/path/to/files', '*.ttl.gz', 'http://dbpedia.org');
 
-# run the loading
-$ rdf_loader_run();
+-- run the loading
+SQL> rdf_loader_run();
 ```
 Check the original article for more options / details
 
